@@ -164,6 +164,7 @@
   .btn-ghost:hover{background:var(--paper-2)}
   .btn-outline-light{border-color:rgba(247,240,225,.4);color:var(--band-ink)}
   .btn-outline-light:hover{border-color:rgba(247,240,225,.75);background:rgba(247,240,225,.07)}
+  .btn-amber{font-weight:600}
 
   /* ── hero ───────────────────────────────── */
   .hero{position:relative;padding:34px 0 10px;overflow:hidden}
@@ -488,6 +489,7 @@
   .total-note{margin-top:12px;font-size:11.5px;line-height:1.6;color:var(--ink-soft)}
   .total-actions{display:flex;align-items:center;gap:10px;margin-top:14px}
   .total-actions .btn{flex:1 1 auto}
+  .total-book{display:flex;width:100%;margin-top:10px;font-weight:600}
   .copy-msg{font-size:12px;color:var(--amber);min-height:1em}
   .total-hint{margin-top:10px;font-size:11.5px;line-height:1.6;color:var(--ink-soft)}
 
@@ -604,9 +606,14 @@
 
   footer{
     margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
-    display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;
-    font-size:11.5px;color:var(--ink-soft);
+    display:grid;gap:8px;
+    font-size:11.5px;line-height:1.7;color:var(--ink-soft);
   }
+  footer .f-top{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+  footer .f-biz{display:flex;flex-wrap:wrap;gap:2px 14px}
+  footer .f-biz span{overflow-wrap:anywhere}
+  footer .f-biz a{color:var(--ink-soft);text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:2px}
+  footer .f-biz a:hover{color:var(--ink)}
   footer .f-brand{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.16em}
 
   /* ── hero studio photo ─────────────────── */
@@ -773,6 +780,7 @@
           오래 듣고 싶은 파일로 건네드립니다.
         </p>
         <div class="hero-cta">
+          <a class="btn btn-amber" href="https://vela-voice-request.equalsun40.chatgpt.site/" target="_blank" rel="noopener">예약 신청서 작성하기</a>
           <a class="btn btn-primary" href="#quote">예상 견적 계산하기</a>
           <a class="btn btn-ghost" href="https://www.instagram.com/vela_voice_story/" target="_blank" rel="noopener">인스타그램 DM</a>
         </div>
@@ -787,7 +795,7 @@
         <div class="ts-head"><b>TAKE 01</b><span>00:40:00</span></div>
         <div class="wave" id="wave"></div>
         <ul class="ts-rows">
-          <li><span>STUDIO</span><b>영월 · 단종로 4, 202호</b></li>
+          <li><span>STUDIO</span><b>강원특별자치도 영월군 단종로 4, 202호</b></li>
           <li><span>VOICE</span><b>가족 · 어린이 · 취미</b></li>
           <li><span>OUTPUT</span><b>WAV · MP3 · 이메일 납품</b></li>
         </ul>
@@ -800,7 +808,7 @@
       <a class="hero-shot-link" href="#studio">스튜디오 사진 7장 보기 ↓</a>
       <figcaption>
         <b>VELA MUSIC STUDIO 컨트롤룸</b>
-        <span>영월 · 단종로 4, 202호</span>
+        <span>강원특별자치도 영월군 단종로 4, 202호</span>
       </figcaption>
     </figure>
   </section>
@@ -811,7 +819,7 @@
     <div class="sec-head">
       <p class="eyebrow"><span>01</span> 스튜디오</p>
       <h2>영월의 녹음실,<br>VELA MUSIC STUDIO</h2>
-      <p class="sec-desc">강원 영월 단종로 4, 202호에 있는 스튜디오입니다. 따뜻한 우드 톤의 컨트롤룸과 보컬 부스에서 녹음부터 믹싱·마스터링까지 한자리에서 마무리합니다. 사진을 누르면 크게 볼 수 있어요.</p>
+      <p class="sec-desc">강원특별자치도 영월군 단종로 4, 202호에 있는 스튜디오입니다. 따뜻한 우드 톤의 컨트롤룸과 보컬 부스에서 녹음부터 믹싱·마스터링까지 한자리에서 마무리합니다. 사진을 누르면 크게 볼 수 있어요.</p>
     </div>
 
     <div class="studio-tags" aria-label="스튜디오 특징">
@@ -1083,7 +1091,8 @@
           <button class="btn btn-primary" id="copyBtn" type="button">견적 복사</button>
           <span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span>
         </div>
-        <p class="total-hint">위 목록은 길게 눌러 복사할 수 있습니다. 복사한 내용을 인스타그램 DM이나 메일로 보내주세요.</p>
+        <a class="btn btn-amber total-book" href="https://vela-voice-request.equalsun40.chatgpt.site/" target="_blank" rel="noopener">예약 신청서 작성하기</a>
+        <p class="total-hint">위 목록은 길게 눌러 복사할 수 있습니다. 복사한 내용을 인스타그램 DM이나 메일로 보내주셔도 좋습니다.</p>
       </div>
     </div>
   </section>
@@ -1242,9 +1251,21 @@
   </div>
 
   <footer>
-    <span class="f-brand">VELA VOICE STORY · VELA MUSIC STUDIO</span>
-    <span>강원특별자치도 영월군 단종로 4, 202호</span>
-    <span>© 2026 VELA MUSIC STUDIO</span>
+    <div class="f-top">
+      <span class="f-brand">VELA VOICE STORY · VELA MUSIC STUDIO</span>
+      <span>© 2026 VELA MUSIC STUDIO</span>
+    </div>
+    <div class="f-biz">
+      <span>상호 벨라뮤직스튜디오</span>
+      <span>대표 박정현</span>
+      <span>사업자등록번호 309-75-00597</span>
+      <span>통신판매업 미신고(예약·현장 및 개별 상담 진행)</span>
+      <span>강원특별자치도 영월군 단종로 4, 202호</span>
+    </div>
+    <div class="f-biz">
+      <span>문의 <a href="mailto:vela_studio@naver.com">vela_studio@naver.com</a></span>
+      <span>인스타그램 <a href="https://www.instagram.com/vela_voice_story/" target="_blank" rel="noopener">@vela_voice_story</a> DM</span>
+    </div>
   </footer>
 
 </div>
